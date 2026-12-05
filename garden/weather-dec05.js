@@ -1,7 +1,7 @@
 (() => {
   const temperatures = [16.4, 16.8, 17.1, 16.3, 15.8, 16.0, 15.7, 15.0, 15.5, 15.5, 15.3, 15.3, 15.6, 16.6, 16.3, 15.6, 14.6, 13.7, 13.3, 12.9, 12.8, 12.6, 12.5, 12.4];
   const section = document.createElement('section');
-  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 5 日天气实况</h2></div><p>阜阳 · 截至 23:00</p></div><p>整点气温最低 12.4°C，最高 17.1°C；23 时气温 12.4°C。出现雷雨，全天累计降水 27.6 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月5日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 5 日天气实况</h2></div><p>阜阳 · 截至 23:00</p></div><p>整点气温最低 12.4°C，最高 17.1°C；23 时气温 12.4°C。全天阴雨，15 个整点记录到降水，累计 27.6 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月5日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
   const anchor = document.querySelector('#archive');
   if (anchor) anchor.before(section);
   const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
