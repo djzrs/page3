@@ -1,1 +1,151 @@
-ewogICJkYXlzIjogWwogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTExLTE5IiwKICAgICAgImNvZGUiOiAzLAogICAgICAibWF4IjogMTEuMiwKICAgICAgIm1pbiI6IDEuNCwKICAgICAgInJhaW4iOiAwLjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjAiLAogICAgICAiY29kZSI6IDAsCiAgICAgICJtYXgiOiAxMi45LAogICAgICAibWluIjogMS41LAogICAgICAicmFpbiI6IDAuMAogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yMSIsCiAgICAgICJjb2RlIjogMCwKICAgICAgIm1heCI6IDE0LjMsCiAgICAgICJtaW4iOiAyLjYsCiAgICAgICJyYWluIjogMC4wCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTExLTIyIiwKICAgICAgImNvZGUiOiAzLAogICAgICAibWF4IjogMTcuNSwKICAgICAgIm1pbiI6IDQuNCwKICAgICAgInJhaW4iOiAwLjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjMiLAogICAgICAiY29kZSI6IDMsCiAgICAgICJtYXgiOiAxNi41LAogICAgICAibWluIjogNy4xLAogICAgICAicmFpbiI6IDAuMAogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yNCIsCiAgICAgICJjb2RlIjogMywKICAgICAgIm1heCI6IDE0LjEsCiAgICAgICJtaW4iOiAzLjEsCiAgICAgICJyYWluIjogMC4wCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTExLTI1IiwKICAgICAgImNvZGUiOiAzLAogICAgICAibWF4IjogMTYuMSwKICAgICAgIm1pbiI6IDMuMSwKICAgICAgInJhaW4iOiAwLjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjYiLAogICAgICAiY29kZSI6IDMsCiAgICAgICJtYXgiOiAxOC45LAogICAgICAibWluIjogOS40LAogICAgICAicmFpbiI6IDAuMAogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yNyIsCiAgICAgICJjb2RlIjogNTEsCiAgICAgICJtYXgiOiAxNy4wLAogICAgICAibWluIjogOC4yLAogICAgICAicmFpbiI6IDAuMQogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOCIsCiAgICAgICJjb2RlIjogNTEsCiAgICAgICJtYXgiOiAxNS4zLAogICAgICAibWluIjogNC43LAogICAgICAicmFpbiI6IDAuMQogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJjb2RlIjogMCwKICAgICAgIm1heCI6IDE4LjAsCiAgICAgICJtaW4iOiAzLjcsCiAgICAgICJyYWluIjogMC4wCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTExLTMwIiwKICAgICAgImNvZGUiOiAwLAogICAgICAibWF4IjogMjEuNiwKICAgICAgIm1pbiI6IDEwLjEsCiAgICAgICJyYWluIjogMC4wCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTAxIiwKICAgICAgImNvZGUiOiAwLAogICAgICAibWF4IjogMjAuNiwKICAgICAgIm1pbiI6IDguNywKICAgICAgInJhaW4iOiAwLjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTItMDIiLAogICAgICAiY29kZSI6IDYzLAogICAgICAibWF4IjogMTUuOCwKICAgICAgIm1pbiI6IDEwLjMsCiAgICAgICJyYWluIjogNy4xCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTAzIiwKICAgICAgImNvZGUiOiAzLAogICAgICAibWF4IjogMTQuNCwKICAgICAgIm1pbiI6IDkuNywKICAgICAgInJhaW4iOiAwLjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTItMDQiLAogICAgICAiY29kZSI6IDUzLAogICAgICAibWF4IjogMTkuMywKICAgICAgIm1pbiI6IDEyLjQsCiAgICAgICJyYWluIjogMS4yCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTA1IiwKICAgICAgImNvZGUiOiA2MywKICAgICAgIm1heCI6IDE3LjEsCiAgICAgICJtaW4iOiAxMC42LAogICAgICAicmFpbiI6IDI2LjYKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTItMDYiLAogICAgICAiY29kZSI6IDYzLAogICAgICAibWF4IjogMTIuNCwKICAgICAgIm1pbiI6IDkuMiwKICAgICAgInJhaW4iOiAxMS45CiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTA3IiwKICAgICAgImNvZGUiOiA2MywKICAgICAgIm1heCI6IDkuMiwKICAgICAgIm1pbiI6IDIuNCwKICAgICAgInJhaW4iOiAxNC4wCiAgICB9LAogICAgewogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTA4IiwKICAgICAgImNvZGUiOiA3MywKICAgICAgIm1heCI6IDQuMywKICAgICAgIm1pbiI6IDAuOCwKICAgICAgInJhaW4iOiA4LjAKICAgIH0sCiAgICB7CiAgICAgICJkYXRlIjogIjIwMjYtMTItMDkiLAogICAgICAiY29kZSI6IDMsCiAgICAgICJtYXgiOiA1LjEsCiAgICAgICJtaW4iOiAtMS42LAogICAgICAicmFpbiI6IDAuMAogICAgfQogIF0KfQo=
+{
+  "days": [
+    {
+      "date": "2026-11-19",
+      "code": 3,
+      "max": 11.2,
+      "min": 1.4,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-20",
+      "code": 0,
+      "max": 12.9,
+      "min": 1.5,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-21",
+      "code": 0,
+      "max": 14.3,
+      "min": 2.6,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-22",
+      "code": 3,
+      "max": 17.5,
+      "min": 4.4,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-23",
+      "code": 3,
+      "max": 16.5,
+      "min": 7.1,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-24",
+      "code": 3,
+      "max": 14.1,
+      "min": 3.1,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-25",
+      "code": 3,
+      "max": 16.1,
+      "min": 3.1,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-26",
+      "code": 3,
+      "max": 18.9,
+      "min": 9.4,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "code": 51,
+      "max": 17.0,
+      "min": 8.2,
+      "rain": 0.1
+    },
+    {
+      "date": "2026-11-28",
+      "code": 51,
+      "max": 15.3,
+      "min": 4.7,
+      "rain": 0.1
+    },
+    {
+      "date": "2026-11-29",
+      "code": 0,
+      "max": 18.0,
+      "min": 3.7,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "code": 0,
+      "max": 21.6,
+      "min": 10.1,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "code": 0,
+      "max": 20.6,
+      "min": 8.7,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "code": 63,
+      "max": 15.8,
+      "min": 10.3,
+      "rain": 7.1
+    },
+    {
+      "date": "2026-12-03",
+      "code": 3,
+      "max": 14.4,
+      "min": 9.7,
+      "rain": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "code": 53,
+      "max": 19.3,
+      "min": 12.4,
+      "rain": 1.2
+    },
+    {
+      "date": "2026-12-05",
+      "code": 63,
+      "max": 17.1,
+      "min": 10.6,
+      "rain": 26.6
+    },
+    {
+      "date": "2026-12-06",
+      "code": 63,
+      "max": 12.4,
+      "min": 9.2,
+      "rain": 11.9
+    },
+    {
+      "date": "2026-12-07",
+      "code": 63,
+      "max": 9.2,
+      "min": 2.4,
+      "rain": 14.0
+    },
+    {
+      "date": "2026-12-08",
+      "code": 73,
+      "max": 4.3,
+      "min": 0.8,
+      "rain": 8.0
+    },
+    {
+      "date": "2026-12-09",
+      "code": 3,
+      "max": 5.1,
+      "min": -1.6,
+      "rain": 0.0
+    }
+  ]
+}
