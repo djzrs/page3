@@ -1,1 +1,26 @@
-KCgpID0+IHsKICBjb25zdCB0ZW1wZXJhdHVyZXMgPSBbMi40LCAyLjMsIDIuMCwgMS45LCAxLjcsIDEuNCwgMS4zLCAxLjMsIDEuOCwgMi4zLCAzLjAsIDMuOCwgNC4zLCAzLjksIDIuNiwgMS44LCAxLjYsIDEuMywgMS4yLCAxLjIsIDEuMCwgMS4wLCAwLjgsIDEuMF07CiAgY29uc3Qgc2VjdGlvbiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3NlY3Rpb24nKTsKICBzZWN0aW9uLmlubmVySFRNTCA9ICc8ZGl2IGNsYXNzPSJoZWFkaW5nIj48ZGl2PjxwIGNsYXNzPSJleWVicm93Ij5IT1VSTFkgVEVNUEVSQVRVUkU8L3A+PGgyPjEyIOaciCA4IOaXpeWkqeawlOWunuWGtTwvaDI+PC9kaXY+PHA+6Zic6ZizIMK3IOaIquiHsyAyMzowMDwvcD48L2Rpdj48cD7mlbTngrnmsJTmuKnmnIDkvY4gMC44wrBD77yM5pyA6auYIDQuM8KwQ++8mzIzIOaXtuawlOa4qSAxLjDCsEPjgILlhajlpKnkuK3pm6rvvIwxNyDkuKrmlbTngrnorrDlvZXliLDpmY3msLTvvIzntK/orqEgOC4wIG1t44CCPC9wPjxkaXYgc3R5bGU9Im92ZXJmbG93LXg6YXV0byI+PHN2ZyB2aWV3Qm94PSIwIDAgODAwIDI2MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSIxMuaciDjml6Uw5pe26IezMjPml7bmlbTngrnmsJTmuKnlj5jljJbmm7Lnur8iIHN0eWxlPSJ3aWR0aDoxMDAlO21pbi13aWR0aDo1NTBweDtoZWlnaHQ6YXV0byI+PC9zdmc+PC9kaXY+PHAgY2xhc3M9Im5vdGUiPuagueaNrjxhIGhyZWY9Imh0dHBzOi8vb3Blbi1tZXRlby5jb20vIj5PcGVuLU1ldGVvIOWOhuWPsuWkqeawlOaVsOaNrjwvYT7vvIjpmJzpmLPnu4/nuqzluqbvvInnu5jliLbvvIzmlbTngrnmsJTmuKnkuLrmqKHlvI/op4LmtYvlgLzvvIzpnZ7lhajlpKnmnoHlgLzjgII8L3A+JzsKICBjb25zdCBhbmNob3IgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCcjYXJjaGl2ZScpOwogIGlmIChhbmNob3IpIGFuY2hvci5iZWZvcmUoc2VjdGlvbik7CiAgY29uc3Qgc3ZnID0gc2VjdGlvbi5xdWVyeVNlbGVjdG9yKCdzdmcnKSwgbnMgPSAnaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnOwogIGZ1bmN0aW9uIGFkZChuYW1lLCBhdHRycywgdGV4dCkgewogICAgY29uc3Qgbm9kZSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnROUyhucywgbmFtZSk7CiAgICBmb3IgKGNvbnN0IFtrLCB2XSBvZiBPYmplY3QuZW50cmllcyhhdHRycykpIG5vZGUuc2V0QXR0cmlidXRlKGssIHYpOwogICAgaWYgKHRleHQgIT09IHVuZGVmaW5lZCkgbm9kZS50ZXh0Q29udGVudCA9IHRleHQ7CiAgICBzdmcuYXBwZW5kQ2hpbGQobm9kZSk7CiAgfQogICAgYWRkKCdsaW5lJywgeyB4MTogNDAsIHkxOiAyNDAuMCwgeDI6IDc3MCwgeTI6IDI0MC4wLCBzdHJva2U6ICcjZGNlNWRkJyB9KTsKICAgIGFkZCgndGV4dCcsIHsgeDogOCwgeTogMjQ0LjAsIGZpbGw6ICcjNjQ3NzZhJywgJ2ZvbnQtc2l6ZSc6IDEyIH0sICcwwrAnKTsKICAgIGFkZCgnbGluZScsIHsgeDE6IDQwLCB5MTogNDAuMCwgeDI6IDc3MCwgeTI6IDQwLjAsIHN0cm9rZTogJyNkY2U1ZGQnIH0pOwogICAgYWRkKCd0ZXh0JywgeyB4OiA4LCB5OiA0NC4wLCBmaWxsOiAnIzY0Nzc2YScsICdmb250LXNpemUnOiAxMiB9LCAnNcKwJyk7CiAgY29uc3QgcHRzID0gW1s0NS4wLCAxNDQuMF0sIFs3Ny41LCAxNDguMF0sIFsxMTAuMCwgMTYwLjBdLCBbMTQyLjUsIDE2NC4wXSwgWzE3NS4wLCAxNzIuMF0sIFsyMDcuNSwgMTg0LjBdLCBbMjQwLjAsIDE4OC4wXSwgWzI3Mi41LCAxODguMF0sIFszMDUuMCwgMTY4LjBdLCBbMzM3LjUsIDE0OC4wXSwgWzM3MC4wLCAxMjAuMF0sIFs0MDIuNSwgODguMF0sIFs0MzUuMCwgNjguMF0sIFs0NjcuNSwgODQuMF0sIFs1MDAuMCwgMTM2LjBdLCBbNTMyLjUsIDE2OC4wXSwgWzU2NS4wLCAxNzYuMF0sIFs1OTcuNSwgMTg4LjBdLCBbNjMwLjAsIDE5Mi4wXSwgWzY2Mi41LCAxOTIuMF0sIFs2OTUuMCwgMjAwLjBdLCBbNzI3LjUsIDIwMC4wXSwgWzc2MC4wLCAyMDguMF0sIFs3OTIuNSwgMjAwLjBdXTsKICBhZGQoJ3BvbHlsaW5lJywgeyBwb2ludHM6IHB0cy5tYXAocCA9PiBwLmpvaW4oJywnKSkuam9pbignICcpLCBmaWxsOiAnbm9uZScsIHN0cm9rZTogJyNlNDg3NGQnLCAnc3Ryb2tlLXdpZHRoJzogMyB9KTsKICBwdHMuZm9yRWFjaCgoW3gsIHkyXSwgaSkgPT4gewogICAgYWRkKCdjaXJjbGUnLCB7IGN4OiB4LCBjeTogeTIsIHI6IDMsIGZpbGw6ICcjZTQ4NzRkJyB9KTsKICAgIGlmIChpICUgMyA9PT0gMCB8fCBpID09PSAyMykgewogICAgICBhZGQoJ3RleHQnLCB7IHgsIHk6IDIzMiwgJ3RleHQtYW5jaG9yJzogJ21pZGRsZScsIGZpbGw6ICcjNjQ3NzZhJywgJ2ZvbnQtc2l6ZSc6IDEyIH0sIFN0cmluZyhpKS5wYWRTdGFydCgyLCAnMCcpICsgJzowMCcpOwogICAgfQogIH0pOwp9KSgpOwo=
+(() => {
+  const temperatures = [2.4, 2.3, 2.0, 1.9, 1.7, 1.4, 1.3, 1.3, 1.8, 2.3, 3.0, 3.8, 4.3, 3.9, 2.6, 1.8, 1.6, 1.3, 1.2, 1.2, 1.0, 1.0, 0.8, 1.0];
+  const section = document.createElement('section');
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 8 日天气实况</h2></div><p>阜阳 · 截至 23:00</p></div><p>整点气温最低 0.8°C，最高 4.3°C；23 时气温 1.0°C。全天中雪，17 个整点记录到降水，累计 8.0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月8日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  const anchor = document.querySelector('#archive');
+  if (anchor) anchor.before(section);
+  const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
+  function add(name, attrs, text) {
+    const node = document.createElementNS(ns, name);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    if (text !== undefined) node.textContent = text;
+    svg.appendChild(node);
+  }
+    add('line', { x1: 40, y1: 240.0, x2: 770, y2: 240.0, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 244.0, fill: '#64776a', 'font-size': 12 }, '0°');
+    add('line', { x1: 40, y1: 40.0, x2: 770, y2: 40.0, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 44.0, fill: '#64776a', 'font-size': 12 }, '5°');
+  const pts = [[45.0, 144.0], [77.5, 148.0], [110.0, 160.0], [142.5, 164.0], [175.0, 172.0], [207.5, 184.0], [240.0, 188.0], [272.5, 188.0], [305.0, 168.0], [337.5, 148.0], [370.0, 120.0], [402.5, 88.0], [435.0, 68.0], [467.5, 84.0], [500.0, 136.0], [532.5, 168.0], [565.0, 176.0], [597.5, 188.0], [630.0, 192.0], [662.5, 192.0], [695.0, 200.0], [727.5, 200.0], [760.0, 208.0], [792.5, 200.0]];
+  add('polyline', { points: pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e4874d', 'stroke-width': 3 });
+  pts.forEach(([x, y2], i) => {
+    add('circle', { cx: x, cy: y2, r: 3, fill: '#e4874d' });
+    if (i % 3 === 0 || i === 23) {
+      add('text', { x, y: 232, 'text-anchor': 'middle', fill: '#64776a', 'font-size': 12 }, String(i).padStart(2, '0') + ':00');
+    }
+  });
+})();
