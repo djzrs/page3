@@ -1,1 +1,30 @@
-KCgpID0+IHsKICBjb25zdCB0ZW1wZXJhdHVyZXMgPSBbMS4wLCAxLjEsIDEuMiwgMS4yLCAxLjEsIDAuOSwgMC41LCAtMC4yLCAtMC4yLCAxLjEsIDIuMywgMy41LCA0LjIsIDQuNywgNS4xLCA1LjEsIDQuNiwgMy4zLCAyLjEsIDEuNCwgMC43LCAwLjAsIC0wLjgsIC0xLjJdOwogIGNvbnN0IHNlY3Rpb24gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzZWN0aW9uJyk7CiAgc2VjdGlvbi5pbm5lckhUTUwgPSAnPGRpdiBjbGFzcz0iaGVhZGluZyI+PGRpdj48cCBjbGFzcz0iZXllYnJvdyI+SE9VUkxZIFRFTVBFUkFUVVJFPC9wPjxoMj4xMiDmnIggOSDml6XlpKnmsJTlrp7lhrU8L2gyPjwvZGl2PjxwPumYnOmYsyDCtyDmiKroh7MgMjM6MDA8L3A+PC9kaXY+PHA+5pW054K55rCU5rip5pyA5L2OIC0xLjLCsEPvvIzmnIDpq5ggNS4xwrBD77ybMjMg5pe25rCU5ripIC0xLjLCsEPjgILlhajlpKnpmLTvvIwwIOS4quaVtOeCueiusOW9leWIsOmZjeawtO+8jOe0r+iuoSAwIG1t44CCPC9wPjxkaXYgc3R5bGU9Im92ZXJmbG93LXg6YXV0byI+PHN2ZyB2aWV3Qm94PSIwIDAgODAwIDI2MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSIxMuaciDnml6Uw5pe26IezMjPml7bmlbTngrnmsJTmuKnlj5jljJbmm7Lnur8iIHN0eWxlPSJ3aWR0aDoxMDAlO21pbi13aWR0aDo1NTBweDtoZWlnaHQ6YXV0byI+PC9zdmc+PC9kaXY+PHAgY2xhc3M9Im5vdGUiPuagueaNrjxhIGhyZWY9Imh0dHBzOi8vb3Blbi1tZXRlby5jb20vIj5PcGVuLU1ldGVvIOWOhuWPsuWkqeawlOaVsOaNrjwvYT7vvIjpmJzpmLPnu4/nuqzluqbvvInnu5jliLbvvIzmlbTngrnmsJTmuKnkuLrmqKHlvI/op4LmtYvlgLzvvIzpnZ7lhajlpKnmnoHlgLzjgII8L3A+JzsKICBjb25zdCBhbmNob3IgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCcjYXJjaGl2ZScpOwogIGlmIChhbmNob3IpIGFuY2hvci5iZWZvcmUoc2VjdGlvbik7CiAgY29uc3Qgc3ZnID0gc2VjdGlvbi5xdWVyeVNlbGVjdG9yKCdzdmcnKSwgbnMgPSAnaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnOwogIGZ1bmN0aW9uIGFkZChuYW1lLCBhdHRycywgdGV4dCkgewogICAgY29uc3Qgbm9kZSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnROUyhucywgbmFtZSk7CiAgICBmb3IgKGNvbnN0IFtrLCB2XSBvZiBPYmplY3QuZW50cmllcyhhdHRycykpIG5vZGUuc2V0QXR0cmlidXRlKGssIHYpOwogICAgaWYgKHRleHQgIT09IHVuZGVmaW5lZCkgbm9kZS50ZXh0Q29udGVudCA9IHRleHQ7CiAgICBzdmcuYXBwZW5kQ2hpbGQobm9kZSk7CiAgfQogICAgYWRkKCdsaW5lJywgeyB4MTogNDAsIHkxOiAyNDAuMCwgeDI6IDc3MCwgeTI6IDI0MC4wLCBzdHJva2U6ICcjZGNlNWRkJyB9KTsKICAgIGFkZCgndGV4dCcsIHsgeDogOCwgeTogMjQ0LjAsIGZpbGw6ICcjNjQ3NzZhJywgJ2ZvbnQtc2l6ZSc6IDEyIH0sICctNcKwJyk7CiAgICBhZGQoJ2xpbmUnLCB7IHgxOiA0MCwgeTE6IDE3My4zLCB4MjogNzcwLCB5MjogMTczLjMsIHN0cm9rZTogJyNkY2U1ZGQnIH0pOwogICAgYWRkKCd0ZXh0JywgeyB4OiA4LCB5OiAxNzcuMywgZmlsbDogJyM2NDc3NmEnLCAnZm9udC1zaXplJzogMTIgfSwgJzDCsCcpOwogICAgYWRkKCdsaW5lJywgeyB4MTogNDAsIHkxOiAxMDYuNywgeDI6IDc3MCwgeTI6IDEwNi43LCBzdHJva2U6ICcjZGNlNWRkJyB9KTsKICAgIGFkZCgndGV4dCcsIHsgeDogOCwgeTogMTEwLjcsIGZpbGw6ICcjNjQ3NzZhJywgJ2ZvbnQtc2l6ZSc6IDEyIH0sICc1wrAnKTsKICAgIGFkZCgnbGluZScsIHsgeDE6IDQwLCB5MTogNDAuMCwgeDI6IDc3MCwgeTI6IDQwLjAsIHN0cm9rZTogJyNkY2U1ZGQnIH0pOwogICAgYWRkKCd0ZXh0JywgeyB4OiA4LCB5OiA0NC4wLCBmaWxsOiAnIzY0Nzc2YScsICdmb250LXNpemUnOiAxMiB9LCAnMTDCsCcpOwogIGNvbnN0IHB0cyA9IFtbNDUuMCwgMTYwLjBdLCBbNzcuNSwgMTU4LjddLCBbMTEwLjAsIDE1Ny4zXSwgWzE0Mi41LCAxNTcuM10sIFsxNzUuMCwgMTU4LjddLCBbMjA3LjUsIDE2MS4zXSwgWzI0MC4wLCAxNjYuN10sIFsyNzIuNSwgMTc2LjBdLCBbMzA1LjAsIDE3Ni4wXSwgWzMzNy41LCAxNTguN10sIFszNzAuMCwgMTQyLjddLCBbNDAyLjUsIDEyNi43XSwgWzQzNS4wLCAxMTcuM10sIFs0NjcuNSwgMTEwLjddLCBbNTAwLjAsIDEwNS4zXSwgWzUzMi41LCAxMDUuM10sIFs1NjUuMCwgMTEyLjBdLCBbNTk3LjUsIDEyOS4zXSwgWzYzMC4wLCAxNDUuM10sIFs2NjIuNSwgMTU0LjddLCBbNjk1LjAsIDE2NC4wXSwgWzcyNy41LCAxNzMuM10sIFs3NjAuMCwgMTg0LjBdLCBbNzkyLjUsIDE4OS4zXV07CiAgYWRkKCdwb2x5bGluZScsIHsgcG9pbnRzOiBwdHMubWFwKHAgPT4gcC5qb2luKCcsJykpLmpvaW4oJyAnKSwgZmlsbDogJ25vbmUnLCBzdHJva2U6ICcjZTQ4NzRkJywgJ3N0cm9rZS13aWR0aCc6IDMgfSk7CiAgcHRzLmZvckVhY2goKFt4LCB5Ml0sIGkpID0+IHsKICAgIGFkZCgnY2lyY2xlJywgeyBjeDogeCwgY3k6IHkyLCByOiAzLCBmaWxsOiAnI2U0ODc0ZCcgfSk7CiAgICBpZiAoaSAlIDMgPT09IDAgfHwgaSA9PT0gMjMpIHsKICAgICAgYWRkKCd0ZXh0JywgeyB4LCB5OiAyMzIsICd0ZXh0LWFuY2hvcic6ICdtaWRkbGUnLCBmaWxsOiAnIzY0Nzc2YScsICdmb250LXNpemUnOiAxMiB9LCBTdHJpbmcoaSkucGFkU3RhcnQoMiwgJzAnKSArICc6MDAnKTsKICAgIH0KICB9KTsKfSkoKTsK
+(() => {
+  const temperatures = [1.0, 1.1, 1.2, 1.2, 1.1, 0.9, 0.5, -0.2, -0.2, 1.1, 2.3, 3.5, 4.2, 4.7, 5.1, 5.1, 4.6, 3.3, 2.1, 1.4, 0.7, 0.0, -0.8, -1.2];
+  const section = document.createElement('section');
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 9 日天气实况</h2></div><p>阜阳 · 截至 23:00</p></div><p>整点气温最低 -1.2°C，最高 5.1°C；23 时气温 -1.2°C。全天阴，0 个整点记录到降水，累计 0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月9日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  const anchor = document.querySelector('#archive');
+  if (anchor) anchor.before(section);
+  const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
+  function add(name, attrs, text) {
+    const node = document.createElementNS(ns, name);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    if (text !== undefined) node.textContent = text;
+    svg.appendChild(node);
+  }
+    add('line', { x1: 40, y1: 240.0, x2: 770, y2: 240.0, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 244.0, fill: '#64776a', 'font-size': 12 }, '-5°');
+    add('line', { x1: 40, y1: 173.3, x2: 770, y2: 173.3, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 177.3, fill: '#64776a', 'font-size': 12 }, '0°');
+    add('line', { x1: 40, y1: 106.7, x2: 770, y2: 106.7, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 110.7, fill: '#64776a', 'font-size': 12 }, '5°');
+    add('line', { x1: 40, y1: 40.0, x2: 770, y2: 40.0, stroke: '#dce5dd' });
+    add('text', { x: 8, y: 44.0, fill: '#64776a', 'font-size': 12 }, '10°');
+  const pts = [[45.0, 160.0], [77.5, 158.7], [110.0, 157.3], [142.5, 157.3], [175.0, 158.7], [207.5, 161.3], [240.0, 166.7], [272.5, 176.0], [305.0, 176.0], [337.5, 158.7], [370.0, 142.7], [402.5, 126.7], [435.0, 117.3], [467.5, 110.7], [500.0, 105.3], [532.5, 105.3], [565.0, 112.0], [597.5, 129.3], [630.0, 145.3], [662.5, 154.7], [695.0, 164.0], [727.5, 173.3], [760.0, 184.0], [792.5, 189.3]];
+  add('polyline', { points: pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e4874d', 'stroke-width': 3 });
+  pts.forEach(([x, y2], i) => {
+    add('circle', { cx: x, cy: y2, r: 3, fill: '#e4874d' });
+    if (i % 3 === 0 || i === 23) {
+      add('text', { x, y: 232, 'text-anchor': 'middle', fill: '#64776a', 'font-size': 12 }, String(i).padStart(2, '0') + ':00');
+    }
+  });
+})();
