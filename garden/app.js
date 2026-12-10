@@ -20,6 +20,14 @@ function todayShanghai() {
   return `${get('year')}-${get('month')}-${get('day')}`;
 }
 
+// 站点构建号：由 bump_version.py 写入 index.html 的 <meta name="x-build">。
+// 每次每日更新都会换一次，保证 data/photos.json 等数据文件不被浏览器/CDN 旧缓存卡住。
+function buildStamp() {
+  const meta = document.querySelector('meta[name="x-build"]');
+  const stamp = meta && meta.getAttribute('content');
+  return stamp || todayShanghai();
+}
+
 function prettyDate(isoDate, options = { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }) {
   return new Intl.DateTimeFormat('zh-CN', { ...options, timeZone: 'Asia/Shanghai' })
     .format(new Date(`${isoDate}T12:00:00+08:00`));
@@ -139,7 +147,7 @@ async function loadJournal() {
   const container = $('#entries');
   const weatherByDate = await loadWeatherIndex();
   try {
-    const response = await fetch(`data/photos.json?v=${encodeURIComponent(todayShanghai())}`, { cache: 'no-store' });
+    const response = await fetch(`data/photos.json?v=${encodeURIComponent(buildStamp())}`, { cache: 'no-store' });
     if (!response.ok) throw new Error('journal unavailable');
     const data = await response.json();
     const records = [...(Array.isArray(data.days) ? data.days : [])].sort((a, b) => b.date.localeCompare(a.date));
@@ -162,7 +170,7 @@ async function loadJournal() {
 async function loadWeatherIndex() {
   const map = new Map();
   try {
-    const response = await fetch(`data/weather.json?v=${encodeURIComponent(todayShanghai())}`, { cache: 'no-store' });
+    const response = await fetch(`data/weather.json?v=${encodeURIComponent(buildStamp())}`, { cache: 'no-store' });
     if (!response.ok) return map;
     const data = await response.json();
     (Array.isArray(data.days) ? data.days : []).forEach((record) => map.set(record.date, record));
@@ -222,7 +230,7 @@ function makeWeatherCard(record) {
 async function loadWeatherArchive(today) {
   const archive = $('#archive-list');
   try {
-    const response = await fetch(`data/weather.json?v=${encodeURIComponent(today)}`, { cache: 'no-store' });
+    const response = await fetch(`data/weather.json?v=${encodeURIComponent(buildStamp())}`, { cache: 'no-store' });
     if (!response.ok) throw new Error('archive unavailable');
     const data = await response.json();
     const records = [...(Array.isArray(data.days) ? data.days : [])].sort((a, b) => b.date.localeCompare(a.date));
