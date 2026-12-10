@@ -1,7 +1,7 @@
 (() => {
   const temperatures = [-0.4, -0.6, -0.8, -1.5, -1.9, -2.3, -2.6, -2.7, -1.5, 1.1, 3.6, 5.3, 6.6, 7.5, 8.2, 8.3, 7.9, 6.5, 5.6, 4.3, 3.5, 3.1, 3.0, 2.7];
   const section = document.createElement('section');
-  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 10 日天气实况</h2></div><p>阜阳 · 截至 16:00（其后时段为预报）</p></div><p>整点气温最低 -2.7°C，最高 8.3°C；16 时气温 7.9°C。实测时段（00—16 时）内晴转大致晴朗，0 个整点记录到降水，累计 0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月10日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 10 日天气实况</h2></div><p>阜阳 · 截至 18:00（其后时段为预报）</p></div><p>整点气温最低 -2.7°C，最高 8.3°C；18 时气温 5.6°C。实测时段（00—18 时）内晴转大致晴朗，0 个整点记录到降水，累计 0.0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月10日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
   const anchor = document.querySelector('#archive');
   if (anchor) anchor.before(section);
   const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
