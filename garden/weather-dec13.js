@@ -1,7 +1,7 @@
 (() => {
   const temperatures = [1.3, 1.3, 1.3, 1.6, 1.8, 1.3, 1.3, 1.1, 1.0, 1.0, 1.0, 1.1, 0.9, 0.9, 0.8, 0.7, 0.7, 0.6, 0.7, 0.7, 0.8, 0.9, 0.9, 0.9];
   const section = document.createElement('section');
-  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 13 日天气实况</h2></div><p>阜阳 · 截至 19:00（其后时段为预报）</p></div><p>整点气温最低 0.6°C，最高 1.8°C；19 时气温 0.7°C。实测时段（00—19 时）内小毛毛雨转强阵雪、中雪，20 个整点记录到降水，累计 19.3 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月13日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>12 月 13 日天气实况</h2></div><p>阜阳 · 截至 20:00（其后时段为预报）</p></div><p>整点气温最低 0.6°C，最高 1.8°C；20 时气温 0.8°C。实测时段（00—20 时）内小毛毛雨转强阵雪、小毛毛雨，21 个整点记录到降水，累计 19.4 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="12月13日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
   const anchor = document.querySelector('#archive');
   if (anchor) anchor.before(section);
   const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
