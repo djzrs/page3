@@ -1,7 +1,7 @@
 (() => {
-  const temperatures = [-0.5, -1.4, -1.8, -2.7, -3.2, -3.5, -4.2, -4.8, -4.0, -3.4, -2.3, -1.0, 0.2, 1.1, 1.7, 1.9, 1.7, 0.7, -0.2, -0.6, -0.9, -1.0, -0.8, -0.8];
+  const temperatures = [-0.5, -1.4, -1.8, -2.7, -3.2, -3.5, -4.2, -4.8, -4.0, -3.4, -2.3, -1.0, 0.2, 1.1, 1.6, 1.8, 1.7, 0.7, -0.3, -0.8, -0.6, -0.8, -0.8, -0.7];
   const section = document.createElement('section');
-  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>1 月 1 日天气实况</h2></div><p>阜阳 · 截至 20:00（其后时段为预报）</p></div><p>整点气温最低 -4.8°C，最高 1.9°C；20 时气温 -0.9°C。实测时段（00—20 时）内阴，0 个整点记录到降水，累计 0.0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="1月1日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
+  section.innerHTML = '<div class="heading"><div><p class="eyebrow">HOURLY TEMPERATURE</p><h2>1 月 1 日天气实况</h2></div><p>阜阳 · 截至 23:00</p></div><p>整点气温最低 -4.8°C，最高 1.8°C；23 时气温 -0.7°C。全天阴，0 个整点记录到降水，累计 0.0 mm。</p><div style="overflow-x:auto"><svg viewBox="0 0 800 260" role="img" aria-label="1月1日0时至23时整点气温变化曲线" style="width:100%;min-width:550px;height:auto"></svg></div><p class="note">根据<a href="https://open-meteo.com/">Open-Meteo 历史天气数据</a>（阜阳经纬度）绘制，整点气温为模式观测值，非全天极值。</p>';
   const anchor = document.querySelector('#archive');
   if (anchor) anchor.before(section);
   const svg = section.querySelector('svg'), ns = 'http://www.w3.org/2000/svg';
@@ -19,7 +19,7 @@
     add('text', { x: 8, y: 209.0, fill: '#64776a', 'font-size': 12 }, '10°');
     add('line', { x1: 40, y1: 150.0, x2: 770, y2: 150.0, stroke: '#dce5dd' });
     add('text', { x: 8, y: 154.0, fill: '#64776a', 'font-size': 12 }, '15°');
-  const pts = [[45.0, 320.5], [77.5, 330.4], [110.0, 334.8], [142.5, 344.7], [175.0, 350.2], [207.5, 353.5], [240.0, 361.2], [272.5, 367.8], [305.0, 359.0], [337.5, 352.4], [370.0, 340.3], [402.5, 326.0], [435.0, 312.8], [467.5, 302.9], [500.0, 296.3], [532.5, 294.1], [565.0, 296.3], [597.5, 307.3], [630.0, 317.2], [662.5, 321.6], [695.0, 324.9], [727.5, 326.0], [760.0, 323.8], [792.5, 323.8]];
+  const pts = [[45.0, 320.5], [77.5, 330.4], [110.0, 334.8], [142.5, 344.7], [175.0, 350.2], [207.5, 353.5], [240.0, 361.2], [272.5, 367.8], [305.0, 359.0], [337.5, 352.4], [370.0, 340.3], [402.5, 326.0], [435.0, 312.8], [467.5, 302.9], [500.0, 297.4], [532.5, 295.2], [565.0, 296.3], [597.5, 307.3], [630.0, 318.3], [662.5, 323.8], [695.0, 321.6], [727.5, 323.8], [760.0, 323.8], [792.5, 322.7]];
   add('polyline', { points: pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: '#e4874d', 'stroke-width': 3 });
   pts.forEach(([x, y], i) => {
     add('circle', { cx: x, cy: y, r: 3, fill: '#e4874d' });
